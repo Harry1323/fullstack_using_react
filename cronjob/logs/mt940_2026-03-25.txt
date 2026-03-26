@@ -1,0 +1,32 @@
+[INFO]  [2026-03-25 08:22:14] [MT940]  INFO — === MT940 Gmail Fetcher Starting ===
+[INFO]  [2026-03-25 08:22:14] [MT940]  INFO — Gmail account : sapbot@rossari.com
+[INFO]  [2026-03-25 08:22:14] [MT940]  INFO — MT940 sender  : CMSCollections@hdfcbank.bank.in
+[INFO]  [2026-03-25 08:22:14] [MT940]  INFO — Subject filter: "MT940"
+[INFO]  [2026-03-25 08:22:14] [MT940]  INFO — Processed dir : "Processed"
+[INFO]  [2026-03-25 08:22:16] [MT940]  INFO — IMAP connected to Gmail.
+[INFO]  [2026-03-25 08:22:17] [MT940]  INFO — INBOX opened — 878 messages total.
+[INFO]  [2026-03-25 08:22:17] [MT940]  INFO — Found 2 email(s) from CMSCollections@hdfcbank.bank.in.
+[INFO]  [2026-03-25 08:22:18] [MT940]  INFO — Fetched 2 email(s). Parsing…
+[INFO]  [2026-03-25 08:22:18] [MT940]  INFO — Processing email UID=1352 | Subject: "Notification - MT940 statement"
+[WARN]  [2026-03-25 08:22:18] [MT940]  WARN —   No attachments found in email UID=1352. Skipping.
+[INFO]  [2026-03-25 08:22:18] [MT940]  INFO — Processing email UID=1372 | Subject: "Notification - MT940 statement"
+[WARN]  [2026-03-25 08:22:18] [MT940]  WARN —   No attachments found in email UID=1372. Skipping.
+[INFO]  [2026-03-25 08:22:18] [MT940]  INFO — All emails processed — emails: 0, inserted: 0, skipped: 0
+[INFO]  [2026-03-25 08:22:18] [MT940]  INFO — === Run complete — emails processed: 0, inserted: 0, skipped: 0 ===
+[INFO]  [2026-03-25 08:22:19] [MT940]  INFO — IMAP connection closed.
+[INFO]  [2026-03-25 08:25:35] [MT940]  INFO — === MT940 Gmail Fetcher Starting ===
+[INFO]  [2026-03-25 08:25:35] [MT940]  INFO — Gmail account : sapbot@rossari.com
+[INFO]  [2026-03-25 08:25:35] [MT940]  INFO — MT940 sender  : CMSCollections@hdfcbank.bank.in
+[INFO]  [2026-03-25 08:25:35] [MT940]  INFO — Subject filter: "MT940"
+[INFO]  [2026-03-25 08:25:35] [MT940]  INFO — Processed dir : "Processed"
+[INFO]  [2026-03-25 08:25:38] [MT940]  INFO — IMAP connected to Gmail.
+[INFO]  [2026-03-25 08:25:38] [MT940]  INFO — INBOX opened — 878 messages total.
+[INFO]  [2026-03-25 08:25:39] [MT940]  INFO — Found 2 email(s) from CMSCollections@hdfcbank.bank.in.
+[INFO]  [2026-03-25 08:25:39] [MT940]  INFO — Fetched 2 email(s). Parsing…
+[INFO]  [2026-03-25 08:25:39] [MT940]  INFO — Processing email UID=1352 | Subject: "Notification - MT940 statement"
+[WARN]  [2026-03-25 08:25:39] [MT940]  WARN —   No attachments found in email UID=1352. Skipping.
+[INFO]  [2026-03-25 08:25:39] [MT940]  INFO — Processing email UID=1372 | Subject: "Notification - MT940 statement"
+[WARN]  [2026-03-25 08:25:39] [MT940]  WARN —   No attachments found in email UID=1372. Skipping.
+[INFO]  [2026-03-25 08:25:39] [MT940]  INFO — All emails processed — emails: 0, inserted: 0, skipped: 0
+[INFO]  [2026-03-25 08:25:39] [MT940]  INFO — === Run complete — emails processed: 0, inserted: 0, skipped: 0 ===
+[INFO]  [2026-03-25 08:25:40] [MT940]  INFO — IMAP connection closed.

@@ -1,0 +1,21 @@
+{
+  "name": "rossari-cronjob",
+  "version": "1.0.0",
+  "description": "Rossari Cron Jobs — MT940 Gmail Fetcher & UTR Checker (Node.js)",
+  "main": "mt940_fetcher.js",
+  "scripts": {
+    "fetch": "node mt940_fetcher.js",
+    "fetch:test-parse": "node mt940_fetcher.js --test-parse",
+    "fetch:db-test": "node mt940_fetcher.js --db-test",
+    "utr-check": "node utr_checker.js --once",
+    "utr-watch": "node utr_checker.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "dotenv": "^16.4.5",
+    "mailparser": "^3.7.1",
+    "mailtrap": "^4.5.1",
+    "node-imap": "^0.9.6",
+    "pg": "^8.11.5"
+  }
+}

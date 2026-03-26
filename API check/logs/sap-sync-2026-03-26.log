@@ -1,0 +1,1125 @@
+[INFO]  Database initialized.
+[INFO]  Fetching from SAP API... Skip: 0
+[ERROR] Error fetching data:  getaddrinfo ENOTFOUND vhrblps4ci.sap.rossari.com
+[INFO]  Database initialized.
+[INFO]  Fetching from SAP API... Skip: 0
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 822 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 814 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 831 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 689 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 345 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 369 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 438 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 469 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 354 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 109 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 355 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 315 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 448 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 540 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 429 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 421 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 344 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 122 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 1900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 113 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 136 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 175 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 213 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 201 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 200 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 200 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 191 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 2900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 179 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 177 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 174 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 127 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 152 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 149 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 132 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 138 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 140 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 167 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 3900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 187 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 327 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 349 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 333 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 347 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 352 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 289 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 170 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 166 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 156 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 4900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 185 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 127 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 169 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 157 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 174 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 161 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 180 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 183 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 185 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 220 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 5900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 239 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 229 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 242 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 206 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 214 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 248 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 242 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 6900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 104 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 153 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 7900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 227 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 168 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 201 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 163 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 8900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 148 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 108 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 126 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 139 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 165 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 132 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 126 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 9900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 135 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 137 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 216 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 273 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 230 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 230 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 247 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 196 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 147 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 163 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 10900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 174 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 194 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 177 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 181 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 148 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 154 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 168 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 169 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 140 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 197 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 11900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 186 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 185 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 261 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 296 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 270 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 280 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 301 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 283 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 261 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 255 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 12900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 235 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 279 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 239 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 291 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 284 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 256 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 262 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 276 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 335 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 589 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 13900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 258 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 103 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 106 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 103 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 112 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 104 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 14900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 15900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 16900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 106 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 103 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 108 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 110 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 17900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 103 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 108 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 116 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 106 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 104 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 111 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 18900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 107 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 103 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 200 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 237 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 166 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 19900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 284 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 236 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 115 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 118 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 116 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 133 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 105 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 108 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 20900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 113 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 115 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 21900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 131 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 22900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 102 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 140 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 149 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 172 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 140 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 157 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 125 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 124 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 139 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 23900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 113 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 121 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 127 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 162 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 148 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 141 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 127 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 136 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 125 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 159 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 24900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 139 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 101 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 131 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 179 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 167 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 162 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 175 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 174 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 132 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 139 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 25900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 149 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 143 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 182 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 171 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 156 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 179 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 131 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 135 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 152 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 149 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 26900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 145 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 143 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 188 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 165 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 196 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 182 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 184 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 154 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 103 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 118 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 27900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 137 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 142 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 148 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 152 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 151 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 167 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 159 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 156 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 169 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 169 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 28900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 177 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 153 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 154 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 145 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 107 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 138 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 159 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 137 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 130 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 150 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 29900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 135 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 155 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 160 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 134 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 159 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 162 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 142 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 132 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 30900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 31900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 32900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 33900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 173 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 1089 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 34900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 35900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36200
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36300
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36400
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36500
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36600
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36700
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36800
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 36900
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 37000
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 37100
+[INFO]  Fetched 100 records in this batch.
+[INFO]  Successfully processed and saved 100 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 37200
+[INFO]  Fetched 11 records in this batch.
+[INFO]  Successfully processed and saved 11 records from this batch.
+[INFO]  Fetching from SAP API... Skip: 37300
+[INFO]  No more records to fetch. Finished!
