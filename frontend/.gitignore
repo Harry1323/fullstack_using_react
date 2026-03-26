@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 # .env
 # backend/.env
+
+API check/node_modules/
+backend/node_modules/
+cronjob/node_modules/
